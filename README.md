@@ -4,6 +4,14 @@ A decentralized web application that rewards users with cryptocurrency for stayi
 
 ## 📌 What Is This?
 
+..
+
+..
+
+..
+
+..
+
 
 FocusToken is a Web3 productivity app that:
 
